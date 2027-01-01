@@ -1,0 +1,6 @@
+{
+  "name": "SwasthyaSathi",
+  "description": "AI health companion for interpreting X-rays, medical reports, profiles, and insurance policies, with zero-record patient triage, admin-approved doctor booking, live video consultations, and refined clinical datasets.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
